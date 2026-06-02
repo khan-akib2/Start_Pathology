@@ -17,9 +17,20 @@
     "email": "ramzankhan4212@gmail.com",
     "testRequired": "Clinical Pathology Inquiry",
     "message": "daadsvdsvdasvda",
-    "status": "Pending",
+    "status": "Issue",
     "createdAt": "2026-06-02T05:16:06.889Z",
-    "updates": []
+    "updates": [
+      {
+        "timestamp": "2026-06-02T05:33:56.669Z",
+        "status": "Confirmed",
+        "note": "Dear Patient,\n\nWe have successfully confirmed your clinical request for Clinical Pathology Inquiry.\n\nOur technician will visit you for sample collection at your preferred time. Please ensure you are fasting for 12 hours prior to the test if biochemistry profiles are required.\n\nBest regards,\nChief Pharmacist, Star Pathology Laboratory"
+      },
+      {
+        "timestamp": "2026-06-02T05:35:08.882Z",
+        "status": "Issue",
+        "note": "Dear Patient,\n\nWe are reviewing your diagnostic request for Clinical Pathology Inquiry.\n\nWe noticed an issue with the booking parameters (e.g. details mismatch / location coverage). Please call our support desk at 8097155142 to clarify, or reply to this update.\n\nBest regards,\nStar Pathology Support Team"
+      }
+    ]
   },
   {
     "id": "sub_1780377225802_suj3o6z90",
@@ -39,8 +50,34 @@
     "email": "ramzankhan4212@gmail.com",
     "testRequired": "Biochemistry Department Inquiry",
     "message": "hello",
-    "status": "Pending",
+    "status": "Confirmed",
     "createdAt": "2026-06-02T05:02:54.480Z",
-    "updates": []
+    "updates": [
+      {
+        "timestamp": "2026-06-02T05:35:26.520Z",
+        "status": "Issue",
+        "note": "Dear Patient,\n\nWe are reviewing your diagnostic request for Biochemistry Department Inquiry.\n\nWe noticed an issue with the booking parameters (e.g. details mismatch / location coverage). Please call our support desk at 8097155142 to clarify, or reply to this update.\n\nBest regards,\nStar Pathology Support Team"
+      },
+      {
+        "timestamp": "2026-06-02T05:35:29.556Z",
+        "status": "Confirmed",
+        "note": "Dear Patient,\n\nWe have successfully confirmed your clinical request for Biochemistry Department Inquiry.\n\nOur technician will visit you for sample collection at your preferred time. Please ensure you are fasting for 12 hours prior to the test if biochemistry profiles are required.\n\nBest regards,\nChief Pharmacist, Star Pathology Laboratory"
+      },
+      {
+        "timestamp": "2026-06-02T05:35:31.932Z",
+        "status": "Confirmed",
+        "note": "Dear Patient,\n\nWe have successfully confirmed your clinical request for Biochemistry Department Inquiry.\n\nOur technician will visit you for sample collection at your preferred time. Please ensure you are fasting for 12 hours prior to the test if biochemistry profiles are required.\n\nBest regards,\nChief Pharmacist, Star Pathology Laboratory"
+      },
+      {
+        "timestamp": "2026-06-02T05:35:34.978Z",
+        "status": "Issue",
+        "note": "Dear Patient,\n\nWe are reviewing your diagnostic request for Biochemistry Department Inquiry.\n\nWe noticed an issue with the booking parameters (e.g. details mismatch / location coverage). Please call our support desk at 8097155142 to clarify, or reply to this update.\n\nBest regards,\nStar Pathology Support Team"
+      },
+      {
+        "timestamp": "2026-06-02T05:35:40.593Z",
+        "status": "Confirmed",
+        "note": "Dear Patient,\n\nWe have successfully confirmed your clinical request for Biochemistry Department Inquiry.\n\nOur technician will visit you for sample collection at your preferred time. Please ensure you are fasting for 12 hours prior to the test if biochemistry profiles are required.\n\nBest regards,\nChief Pharmacist, Star Pathology Laboratory"
+      }
+    ]
   }
 ]
