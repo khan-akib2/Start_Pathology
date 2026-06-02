@@ -1,0 +1,40 @@
+<svg viewBox="0 0 450 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  {/* Red Star icon */}
+  <path
+    d="M35 15 L43 36 L65 36 L47 50 L54 71 L35 58 L16 71 L23 50 L5 36 L27 36 Z"
+    fill="#EF4444"
+  />
+  {/* STAR text in Blue */}
+  <text
+    x="75"
+    y="65"
+    fill="#2457E0"
+    font-size="54"
+    font-weight="900"
+    font-family="system-ui, -apple-system, sans-serif"
+    letter-spacing="-1"
+  >
+    STAR
+  </text>
+  {/* PATHOLOGY LABORATORY text in Green */}
+  <text
+    x="225"
+    y="42"
+    fill="#10B981"
+    font-size="24"
+    font-weight="800"
+    font-family="system-ui, -apple-system, sans-serif"
+  >
+    PATHOLOGY
+  </text>
+  <text
+    x="225"
+    y="70"
+    fill="#10B981"
+    font-size="24"
+    font-weight="850"
+    font-family="system-ui, -apple-system, sans-serif"
+  >
+    LABORATORY
+  </text>
+</svg>

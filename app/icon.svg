@@ -1,0 +1,7 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  {/* Red Star */}
+  <path
+    d="M50 8 L63 36 L93 36 L69 54 L78 82 L50 64 L22 82 L31 54 L7 36 L37 36 Z"
+    fill="#EF4444"
+  />
+</svg>
